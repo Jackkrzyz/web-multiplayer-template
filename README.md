@@ -178,7 +178,6 @@ camera.lookAt(myPosition.x, 1, myPosition.z);
 | Command | Description |
 |---------|-------------|
 | `npm start` | Start production server |
-| `npm run loadtest` | Run load test with bots |
 
 ---
 
