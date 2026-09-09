@@ -1,4 +1,5 @@
 # Multiplayer Game Template
+## built w/ claude code
 
 A real-time multiplayer game template using **Colyseus** (networking) and **Three.js** (3D graphics). Features first-person controls with bean-shaped player characters.
 
